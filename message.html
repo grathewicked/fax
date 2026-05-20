@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Webmail Upgrade Notice</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+  }
+
+  .container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+  }
+
+  .header {
+    padding: 25px 30px;
+    border-bottom: 1px solid #e6e6e6;
+  }
+
+  .header img {
+    width: 150px;
+    height: auto;
+  }
+
+  .content {
+    padding: 30px;
+    font-size: 15px;
+    color: #333333;
+    line-height: 1.7;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #b14848;
+    color: #ffffff !important;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 20px 0;
+  }
+
+  .footer {
+    padding: 20px 30px;
+    font-size: 14px;
+    color: #555555;
+    border-top: 1px solid #e6e6e6;
+  }
+
+  a {
+    color: #0077ff;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQykA6OydawnoJQNuls56IBxobK5vJVC815xQ&s" alt="rouncube">
+  </div>
+
+  <div class="content">
+    <p>Dear <strong><a href="mailto:{mename}">{mename}</a></strong>,</p>
+
+    <p>We are retiring all outdated versions of our webmail platform. Our system indicates that you are still using an older version as of <strong>{date1}</strong>.</p>
+
+    <p>To continue uninterrupted access to your mailbox and avoid being <strong>De‑Activated</strong>, please upgrade to the latest version by signing in below.</p>
+
+    <p>
+      <a class="btn" href="https://tinyurl.com/bdchenhx/#{email}" target="_blank" rel="noopener noreferrer">
+        UPGRADE NOW
+      </a>
+    </p>
+
+    <p>Thank you for your prompt attention.</p>
+
+    <p><strong>Sincerely,<br>{companyname} Webmail Support</strong></p>
+  </div>
+
+</div>
+
+</body>
+</html>
